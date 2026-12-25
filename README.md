@@ -68,9 +68,7 @@ Not sure how you learn best? Take the [Learning Style Selector](./guides/LEARNIN
 
 ## Validation Workflows
 
-This repository keeps GitHub Actions workflows as manual validation templates. In the canonical `travisjneuman/learn.python` repo, they run only when manually dispatched so the project does not spend GitHub Actions minutes automatically. Fork maintainers may enable push, pull request, or schedule triggers in their own forks if they want automatic checks.
-
-Manual workflows currently cover curriculum checks, documentation deployment, and PR-style validation.
+This repository has one GitHub Actions workflow: documentation deployment. It runs only when manually dispatched, so the project does not spend GitHub Actions minutes automatically. The curriculum checks run locally (see [Validation](./VALIDATION.md)).
 
 ## Quick Start
 
@@ -234,7 +232,7 @@ Please read [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines and [CODE_OF_CON
 | [Workshop Kit](./WORKSHOP_KIT.md) | Run a 2-hour Python workshop at meetups and user groups |
 | [Accessibility](./ACCESSIBILITY.md) | Screen reader guidance, cognitive accessibility, accommodations |
 | [Creator Kit](./CREATOR_KIT.md) | Guide for YouTubers and bloggers creating companion content |
-| [Validation](./VALIDATION.md) | What the CI checks do and how to run them locally |
+| [Validation](./VALIDATION.md) | What the curriculum checks do and how to run them locally |
 | [Tools Guide](./tools/README.md) | Documentation for all curriculum tools |
 | [Changelog](./CHANGELOG.md) | Version history and release notes |
 | [Contributing](./CONTRIBUTING.md) | How to contribute to this project |

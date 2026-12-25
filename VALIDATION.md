@@ -4,11 +4,11 @@ This document explains how the curriculum's structure and integrity are validate
 
 ---
 
-## CI Pipeline
+## The Checks
 
-The GitHub Actions workflow (`.github/workflows/curriculum-checks.yml`) runs two job groups:
+The checks run locally only. There is no GitHub Actions workflow for them.
 
-### Quick Checks (runs on every manual trigger)
+### Quick Checks
 
 These checks validate the curriculum structure without running full project tests:
 
@@ -24,7 +24,7 @@ These checks validate the curriculum structure without running full project test
 | Project smoke checks | `projects/run_smoke_checks.sh` | Quick syntax check on all project.py files (imports parse, no syntax errors). |
 | Elite smoke checks | `projects/run_elite_smoke_checks.sh` | Same as above but for elite track projects. |
 
-### Full Smoke (quarterly or manual trigger with `full_smoke=true`)
+### Full Smoke
 
 | Step | Script | What It Validates |
 |------|--------|-------------------|
@@ -34,7 +34,7 @@ These checks validate the curriculum structure without running full project test
 
 ## What "Pass" Means
 
-A passing CI run means:
+A passing run means:
 
 - Every markdown file that should exist does exist
 - Every internal link points to a real file
@@ -107,14 +107,6 @@ ruff check .
 cd projects/level-0/01-terminal-hello-lab
 python -m pytest tests/
 ```
-
----
-
-## CI Schedule
-
-- **Manual:** Trigger anytime via GitHub Actions "Run workflow" button
-- **Quarterly:** Runs automatically on January 1, April 1, July 1, and October 1 at 06:00 UTC
-- **Full smoke:** Only runs on the quarterly schedule or when manually triggered with `full_smoke: true`
 
 ---
 

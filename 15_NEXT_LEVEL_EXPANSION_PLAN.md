@@ -14,7 +14,7 @@ This document converts your answers into an implementation-ready expansion plan.
 8. Progress tracking: manual, docs-based progress logs and checkpoint notes (no app required).
 9. Update cadence: quarterly.
 10. Governance owner: (curriculum maintainer).
-11. CI automation (recommended): yes, enabled.
+11. CI automation: none; curriculum checks run locally.
 12. Data policy: both anonymized real examples and mock data.
 13. SME definition: best-in-class practical standard (operational + engineering + teaching).
 14. Maintenance budget (recommended): 2 hours/week + 1 quarterly deep review.
@@ -48,12 +48,11 @@ Implement in two waves.
   - alternate format packs (printable/offline),
   - explicit reading-level tracks.
 
-### CI recommendation
-Enable CI now with:
+### Check recommendation
+Run these locally (see [VALIDATION.md](./VALIDATION.md)):
 - markdown relative-link integrity checks,
 - project smoke checks,
-- quick checks on push/PR,
-- full smoke on quarterly schedule + manual trigger.
+- full smoke each quarter.
 
 ### Maintenance recommendation
 - Weekly: 2 hours
