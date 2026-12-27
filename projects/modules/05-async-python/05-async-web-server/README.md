@@ -53,6 +53,30 @@ Then visit `/docs` in your browser to interact with the API.
 2. Remove `async` from an endpoint that uses `await`. What error do you get?
 3. Start a background task that raises an exception. What happens to the response?
 
+**Try step 3.** With the lesson dependencies and pytest installed, run
+this from the project directory.
+
+```bash
+python -m pytest tests/test_callback_failure.py -k after_response
+```
+
+The [test](tests/test_callback_failure.py) makes the task fail. Why does
+`/background-job` still say the task started when the log is empty?
+Try removing `raise_app_exceptions=False`. What does the test client see now?
+
+**Optional follow-up.** What if the app saves the request before it replies?
+The same file includes a second app that uses a SQLite worker. Review the
+packages at the top of the file first. This command uses uv to download
+them into a separate environment.
+
+```bash
+uv run --script tests/test_callback_failure.py
+```
+
+Look for a 202 response and a pending request. A fresh Python process
+finishes the job without a second POST. The script removes the temporary
+database when it exits.
+
 ## Fix it
 
 1. Replace `time.sleep()` with `asyncio.sleep()` so other requests are not blocked.
